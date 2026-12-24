@@ -1,0 +1,7 @@
+mss>=9.0
+Pillow>=10.0
+# dev server, test client and tests
+websockets>=13.0
+pytest>=8.0
+# only for pocketpc_stream/transfer.py clipboard (V1.0)
+pyperclip>=1.8
